@@ -1,1 +1,1 @@
-proje Tombet mobil aplikayonudur
+proje Tombet mobil aplikasyonudur
